@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+.env
+__pycache__/
+*.pyc
+
+# PyInstaller / Build outputs
+build/
+# dist/
+*.spec
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Library DLLs (opsional, jika ingin orang lain download sendiri)
+# libusb-1.0.dll

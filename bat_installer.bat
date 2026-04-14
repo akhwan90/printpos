@@ -1,0 +1,1 @@
+pyinstaller --noconfirm --onefile --console --name "PrinterAgent" --add-data "C:\Users\ThinkPad T14\Documents\python\printpos\printpos\Lib\site-packages\escpos\capabilities.json;escpos" agent.py
